@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #0b0e14;
+    color: #f3f5f8;
+    letter-spacing: 0;
+    font-style: normal;
+  }
+
+  * {
+    letter-spacing: 0;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0b0e14;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #232b3b;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #333e54;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.flat-surface {
+  background-color: #121722;
+  border-radius: 4px;
+}
+
+.flat-recess {
+  background-color: #1a2130;
+  border-radius: 4px;
+}
+
+.range-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  background: #232c3d;
+  outline: none;
+}
+
+.range-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: #38bdf8;
+  cursor: pointer;
+}
+
+.range-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  border: none;
+  background: #38bdf8;
+  cursor: pointer;
+}
+
+/* Flat dark Leaflet overrides matching #0b0e14 */
+.leaflet-container {
+  background: #0f141e;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+.leaflet-control-zoom a {
+  background: #121722 !important;
+  color: #f3f5f8 !important;
+  border-color: #1e2536 !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background: #1a2130 !important;
+}
+
+.leaflet-control-attribution {
+  background: #0b0e14 !important;
+  color: #6c7689 !important;
+  font-size: 10px !important;
+}
+
+.leaflet-control-attribution a {
+  color: #9ba4b5 !important;
+}
+
+.vg-tooltip {
+  background: #0b0e14 !important;
+  color: #f3f5f8 !important;
+  border: none !important;
+  border-radius: 4px !important;
+  padding: 4px 8px !important;
+  font-size: 11px !important;
+}
+
+.vg-tooltip::before {
+  display: none !important;
+}
+
+.vg-osm-tiles {
+  filter: invert(100%) hue-rotate(180deg) brightness(0.76) contrast(0.92) saturate(0.45);
+}

@@ -1,0 +1,8 @@
+[build]
+  command = "npm install --no-audit --no-fund && cd frontend && npm ci && npm run build"
+  publish = "frontend/dist"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
